@@ -1,0 +1,26 @@
+{
+  "name": "DirectDrop — Direct File Transfer",
+  "short_name": "DirectDrop",
+  "description": "Direct file transfer between Android, iPhone, Windows, and Mac. Created by Pradip Parmar from Dhota.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f9fafb",
+  "theme_color": "#2563eb",
+  "categories": ["utilities", "productivity"],
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
